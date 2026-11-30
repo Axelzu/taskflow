@@ -1,0 +1,8 @@
+node_modules
+coverage
+reports
+data
+cypress
+tests
+.git
+k8s
